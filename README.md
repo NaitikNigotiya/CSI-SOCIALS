@@ -1,13 +1,12 @@
-# CSI Bennett – Link-in-Bio 🚀
+# CSI Photo Dome 🌐
 
-A modern, responsive link-in-bio landing page for the **Computer Society of India (CSI), Bennett University Student Chapter**.
+An interactive 3D Photo Dome and showcase website for **CSI (Computer Society of India)**, featuring Three.js, React Three Fiber, and GSAP animations.
 
 ## 🌟 Features
-- Sleek slate-blue glassmorphic cards with subtle ambient glow
-- Responsive single-column layout (mobile-first, max-width 480px)
-- Staggered entrance animation with `prefers-reduced-motion` support
-- All editable content centralized in `src/data/links.js`
-- Built with React + Vite and zero external UI/icon libraries (inline SVG only)
+- Interactive 3D Photo Dome and curved grid gallery
+- Cinematic photo viewer with smooth transitions
+- Top navigation HUD and radar widget
+- High-performance 3D rendering with `@react-three/fiber` and `@react-three/drei`
 
 ## 🛠️ Development
 

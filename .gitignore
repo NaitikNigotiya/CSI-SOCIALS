@@ -20,3 +20,8 @@ dist-ssr
 Thumbs.db
 .vscode
 .idea
+
+# Temporary raw photo dumps
+**/raw*/
+**/raw-images/
+
