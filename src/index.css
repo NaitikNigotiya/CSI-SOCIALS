@@ -12,8 +12,8 @@
   --csi-dome: #242426;
   --csi-globe: #242426;
 
-  --sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --display: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   color-scheme: dark;
 }
@@ -39,6 +39,28 @@ body {
   font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6,
+.hero-heading,
+.social-heading,
+.card-title,
+.brand-title,
+.footer-brand-title,
+.hud-pill,
+.btn,
+.btn-pill,
+.domain-badge,
+.social-tag-badge,
+.card-badge,
+.card-action,
+.contact-label,
+.contact-btn,
+.footer-back-top,
+.footer-coords,
+.scroll-down-hint,
+.radar-tag {
+  font-family: var(--display);
 }
 
 #root {
@@ -969,17 +991,20 @@ body {
 }
 
 .contact-label {
+  font-family: var(--display);
   font-size: 9.5px;
   font-weight: 600;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.22em;
   color: var(--csi-secondary);
 }
 
 .contact-email {
-  font-size: clamp(16px, 2vw, 22px);
-  font-weight: 600;
+  font-family: var(--display);
+  font-size: clamp(17px, 2.2vw, 24px);
+  font-weight: 700;
   color: var(--csi-text);
-  font-family: monospace;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
 }
 
 .contact-btn {
